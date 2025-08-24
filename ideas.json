@@ -1,0 +1,34 @@
+{
+  "ideas": [
+    {
+      "id": 1,
+      "title": "Smart Budget Tracker",
+      "category": "Finance",
+      "description": "A simple tool to track daily expenses and suggest savings habits."
+    },
+    {
+      "id": 2,
+      "title": "Book Recommender",
+      "category": "Education",
+      "description": "Recommends books based on your reading history and favorite genres."
+    },
+    {
+      "id": 3,
+      "title": "Health Habit Logger",
+      "category": "Wellness",
+      "description": "Keeps track of your habits like water intake, sleep, and workouts."
+    },
+    {
+      "id": 4,
+      "title": "Travel Packing Assistant",
+      "category": "Lifestyle",
+      "description": "Generates a packing list based on destination, weather, and trip length."
+    },
+    {
+      "id": 5,
+      "title": "Language Flashcards",
+      "category": "Learning",
+      "description": "Helps memorize new words with flashcards and spaced repetition."
+    }
+  ]
+}
